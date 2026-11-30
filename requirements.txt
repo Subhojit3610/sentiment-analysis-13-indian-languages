@@ -1,0 +1,13 @@
+# Versions used to run notebooks/02_approach_comparison.ipynb on Kaggle (Tesla T4, Python 3.13)
+torch==2.11.0
+transformers==5.17.0
+unsloth==2026.11.12
+peft==0.22.0
+bitsandbytes==0.50.2
+sentence-transformers==6.3.0
+scikit-learn==1.6.1
+pandas==2.3.3
+numpy==2.1.3
+scipy==1.16.3
+matplotlib==3.10.0
+# Notebook 1 (the challenge submission) ran with unsloth 2025.2.12, transformers 4.48.3, torch 2.5.1 and trl.
